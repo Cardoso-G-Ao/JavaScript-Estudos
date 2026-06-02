@@ -1,0 +1,246 @@
+*{
+  margin: 0;
+}
+
+body{
+    background-color: var(--cor-principal);
+ 
+}
+:root
+{
+    --cor-principal: black;
+    --cor-segundaria: white;
+    --cor-terciaria: red;
+}
+header 
+{
+width: 30% ;
+height: 100vh;
+position: fixed;
+display: flex;
+flex-direction: column;
+ transition: width 0.3s;
+overflow: hidden;
+justify-items: center;
+align-self: center;
+margin-top: 3.1%;
+margin-left: 1%;
+gap: 3vh;
+}
+.Itens-Header i{
+    font-size: 1.8rem;
+    
+}
+
+.Itens-Header{
+    color: var(--cor-terciaria);
+    display: flex;
+    flex-direction: row;
+   height: 8vh;
+   width: auto;
+  align-items: center;
+}
+.Itens-Header a{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5vh;
+    text-decoration: none;
+}
+#X{
+    margin-left: 1.2%;
+    margin-top: 1%;
+    font-size: 2.0rem;
+    width: 5%;
+    position: fixed;
+}
+#icone {
+     margin-left: 1.2%;
+    margin-top: 1%;
+    font-size: 1.8rem;
+    position: fixed;
+}
+/*
+header:hover
+{
+    width: auto;
+}
+
+header h1{
+    opacity: 0;
+    transform: translate(-30px);
+    
+}
+header:hover  .Itens-Header h1 , a{
+opacity: 1;
+
+}
+*/
+.check-Menu
+{
+    display: none;
+}
+#Menu-I {
+      font-size: 30px;
+      cursor: pointer;
+      color: var(--cor-terciaria);
+      
+    }  
+.menu h1 {
+display: none;   
+}
+
+i{
+    color: var(--cor-terciaria);
+}
+
+
+.check-Menu:checked ~ .menu  h1   {
+    display: block;
+    transform: translateX(-100px);
+    animation: animation-right 1s forwards;
+    color: var(--cor-terciaria);
+    width: auto;
+  
+    transition: 0.8s ease, transform 0.8s ease;
+}
+.check-Menu:checked ~ .menu  a {
+  text-decoration: none;
+
+}
+.check-Menu:checked ~ .menu  a:hover   {
+   border: 1px  var(--cor-terciaria) solid;
+   transform: translateX(5%);
+    padding: 5px;
+    
+}
+    @keyframes animation-right {
+      to {
+        opacity: +1;
+        transform: translateX(0);
+       
+      }
+    }
+ #Menu-I .fa-xmark 
+ {
+    display: none;
+    
+ }
+.check-Menu:checked + label  #icone  {
+ display: none;
+}
+
+.check-Menu:checked  + label #X  {
+display: block;
+}
+
+.apresentacao
+{
+    width: 100%;
+    height:2020px;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+.divisao-img 
+{
+   display: grid;
+    grid-template-columns: 20% 40% 40%;
+    grid-template-rows: 20% 80%;
+    justify-items: center;
+}
+.T-Never
+{
+    font-size: 2.5rem;
+    grid-row-start: 2;
+    grid-column-start: 3;
+    color: var(--cor-terciaria);
+    align-self: center;
+    text-align: center;
+   
+}
+.I
+{
+    grid-column-start: 2;
+    grid-row-start: 2;
+    width: auto;
+    height: 50vh;
+  border-radius: 15px;
+  cursor: pointer;
+  
+}
+.Titulo
+{
+    color: var(--cor-terciaria);
+   justify-self: center;
+   width: 100%;
+   height: auto;
+    font-size: 2rem;
+    justify-items: center;
+    align-content: center;
+  
+}
+.IA{
+     grid-column-start: 2;
+    grid-row-start: 2;
+    width: auto;
+    height: 50vh;
+  border-radius: 15px;
+  cursor: pointer;
+}
+@media (max-width:768px) and (min-width:320px)
+{
+   
+    header{
+    gap: 1vh;
+    width: 0;
+    z-index: 1;
+    background-color: var(--cor-principal);
+    margin-top: 10%;
+} 
+    .Itens-Header
+{
+    font-size: 0.8rem;
+}
+.check-Menu:checked ~ .menu
+{
+    width: auto;
+     animation: animation-right 1s forwards;
+    transition: 0.8s ease;
+}
+keyframes animation-right {
+      to {
+        opacity: +1;
+        transform: translateX(0);
+       
+      }
+    }
+.apresentacao
+{
+    height: auto;
+}
+.Titulo
+{
+    font-size: 1.3rem;
+    
+}
+.check-Menu:checked ~ .menu  h1   {
+    display: block;
+    transform: translateX(-50px);
+    animation: animation-right 1s forwards;
+    color: var(--cor-terciaria);
+    width: auto;
+    margin-right: 10px;
+    transition: 0.8s ease, transform 0.8s ease;
+}
+.T-Never
+{
+    font-size: 5vw;
+    margin-right: 1%;
+}
+.I ,.IA
+{
+    width: 70%;
+    height: auto
+}
+}
