@@ -1,0 +1,42 @@
+#informacoes{
+    display: grid;
+    grid-template-rows: 6;
+    grid-template-columns: 2;
+    width:350px;
+    height: 500px;
+    text-align: start;
+    background-color: black;
+    border: black solid 3px;
+    margin-left: 39%;
+    margin-top: 10%;
+    border-radius: 40px;
+    border: white 2px solid;
+}
+#btn_puxa{
+    margin-top: 5px;
+    width: 50%;
+    margin-left: 24%;
+    border-radius: 30px;
+}
+p{
+    grid-column-start: 1;
+    border: solid black 1px;
+    border-radius: 300px;
+    background-color: white;
+    height: 20px;
+    padding-left: 5px;
+    width: 50%;
+    margin-left: 24%;
+}
+body{
+    background-image: url("lepo\ lepo.png");
+}
+span{
+    color: white;
+    margin-left: 24%;
+}
+#voltar{
+    width: 50%;
+    margin-left: 25%;
+    border-radius: 30px;
+}
